@@ -15,6 +15,11 @@ URL:		https://noflushd.sourceforge.net/
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 Requires(pre):	rpm-helper
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 noflushd is a simple daemon that monitors disk activity and spins down
 disks whose idle time exceeds a certain timeout. It requires a kernel thread
